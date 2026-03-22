@@ -1,0 +1,21 @@
+{
+  "name": "webpack-practice",
+  "version": "1.0.0",
+  "description": "Webpack setup for Odin Project",
+  "main": "index.js",
+  "scripts": {
+    "start": "webpack serve --port 4000",
+    "build": "webpack --mode production"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "css-loader": "^6.10.0",
+    "html-webpack-plugin": "^5.6.0",
+    "style-loader": "^3.3.0",
+    "webpack": "^5.90.0",
+    "webpack-cli": "^5.1.0",
+    "webpack-dev-server": "^4.15.0"
+  }
+}
